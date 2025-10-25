@@ -1,0 +1,5 @@
+{
+  "name": "Dice Roller Deluxe",
+  "description": "A visually appealing web application for rolling dice. Users can select from various die types, choose a color, and watch a satisfying animation as the die tumbles to reveal the result.",
+  "requestFramePermissions": []
+}
